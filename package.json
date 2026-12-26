@@ -1,0 +1,23 @@
+{
+  "name": "gadha",
+  "version": "0.0.1",
+  "description": "lightweight nodejs server",
+  "keywords": [
+    "nodejs",
+    "server"
+  ],
+  "homepage": "https://github.com/rituraj-pritish/gadha#readme",
+  "bugs": {
+    "url": "https://github.com/rituraj-pritish/gadha/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rituraj-pritish/gadha.git"
+  },
+  "license": "GPL-3.0",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
