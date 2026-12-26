@@ -10,20 +10,28 @@
 
 Inside terminal
 ```js
-npm install gadha
+npm install @khet/gadha
 ```
 
 ### Usage
 
 ```js
-import server from 'gadha'
+import server from '@khet/gadha'
 
 const PORT = process.env.PORT || 8080
 
 const app = server()
 
-app.get('/endpoint', (req, res) => {
-    res.end('hellow world!')
+app.get('/get-endpoint', (req, res) => {
+  res.end('hellow world!')
+})
+
+app.post('/post-endpoint', (req, res) => {
+  const body = req.body
+
+  ...
+
+  res.end()
 })
 
 app.listen(
