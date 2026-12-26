@@ -1,18 +1,18 @@
 {
-  "name": "gadha",
+  "name": "@khet/gadha",
   "version": "0.0.1",
   "description": "lightweight nodejs server",
   "keywords": [
     "nodejs",
     "server"
   ],
-  "homepage": "https://github.com/rituraj-pritish/gadha#readme",
+  "homepage": "https://github.com/rituraj-pritish/khet-gadha#readme",
   "bugs": {
-    "url": "https://github.com/rituraj-pritish/gadha/issues"
+    "url": "https://github.com/rituraj-pritish/khet-gadha/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/rituraj-pritish/gadha.git"
+    "url": "git+https://github.com/rituraj-pritish/khet-gadha.git"
   },
   "license": "GPL-3.0",
   "type": "commonjs",
